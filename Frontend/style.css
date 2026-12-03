@@ -1849,6 +1849,13 @@ footer {
   display: flex;
   gap: 1.5rem;
   align-items: center;
+  flex: 1;
+}
+
+/* Empty right column matching the socials, so the copyright stays centred */
+.footer-container::after {
+  content: "";
+  flex: 1;
 }
 
 .footer-icon {

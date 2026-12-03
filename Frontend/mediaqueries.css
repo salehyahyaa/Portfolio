@@ -502,6 +502,14 @@
     padding: 2rem 1rem;
   }
   
+  .footer-socials {
+    flex: none;
+  }
+
+  .footer-container::after {
+    display: none;
+  }
+
   .footer-copyright,
   .footer-credit {
     text-align: center;

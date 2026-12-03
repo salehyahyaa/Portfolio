@@ -1987,6 +1987,15 @@ footer {
   opacity: 0.8;
 }
 
+/* Google Scholar keeps its brand colours in both themes */
+.footer-icon[src*="google-scholar"],
+.footer-icon[src*="google-scholar"]:hover,
+[data-theme="dark"] .footer-icon[src*="google-scholar"],
+[data-theme="dark"] .footer-icon[src*="google-scholar"]:hover {
+  filter: none;
+  border-radius: 0;
+}
+
 .footer-copyright {
   color: var(--text-secondary);
   font-size: 1rem;

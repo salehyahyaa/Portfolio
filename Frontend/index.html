@@ -12,8 +12,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel = "stylesheet" href="style.css?v=2.8" />
-    <link rel = "stylesheet" href="mediaqueries.css?v=2.8" />
+    <link rel = "stylesheet" href="style.css?v=2.10" />
+    <link rel = "stylesheet" href="mediaqueries.css?v=2.10" />
     <script>
       // Defined inline in <head> so the hero tab onclick handlers work even
       // before script.js (loaded at the end of <body>) has finished downloading.
@@ -83,6 +83,12 @@
                 alt = "Github profile"
                 class = "menu-icon" 
                 onclick= "location.href ='https://github.com/salehyahyaa'"
+              />
+              <img 
+                src = "./images/google-scholar.svg" 
+                alt = "Google Scholar profile"
+                class = "menu-icon" 
+                onclick= "location.href ='https://scholar.google.com/citations?view_op=list_works&amp;hl=en&amp;user=Eul5duQAAAAJ'"
               />
             </div>
           </div>
@@ -181,6 +187,29 @@
     <div class="experience-right">
       <div class = "experience-details-container">
 
+    <!-- Experience Card -1 - Rocket Company (placeholder, no description) -->
+    <div class = "experience-card scroll-animate">
+      <div class="logo-container">
+        <img src = "./images/rocket-company.svg" alt="Rocket Company logo" class="company-logo" loading="lazy" />
+      </div>
+      <div class="experience-content">
+        <h3><span class="company-name">Rocket Company (hidden/TBA)</span></h3>
+      </div>
+    </div>
+
+    <!-- Experience Card 0a - Visiting Researcher, Johns Hopkins University -->
+    <div class = "experience-card scroll-animate">
+      <div class="logo-container">
+        <img src = "./images/JHU.jpg" alt="Johns Hopkins University logo" class="company-logo" loading="lazy" />
+      </div>
+      <div class="experience-content">
+        <h3>Visiting Researcher @<br class="mobile-break"> <span class="company-name">Johns Hopkins University</span></h3>
+        <ul class = "experience-points">
+          <li>AI Strategy, Reasoning, Performance Evaluation<br>Under Dr. Jim Liew &amp; SoKat</li>
+        </ul>
+      </div>
+    </div>
+
     <!-- Experience Card 0 - SoKat -->
     <div class = "experience-card scroll-animate">
       <div class="logo-container">
@@ -221,7 +250,7 @@
       <div class = "experience-content">
         <h3>Software Engineer Intern @<br class="mobile-break"> <span class = "company-name">Stealth Startup</span></h3>
         <ul class="experience-points">
-          <li>Risk and Payout Intelligence</li>
+          <li>Risk &amp; Payout Intelligence</li>
         </ul>
       </div>
       <div class="experience-date-wrapper">

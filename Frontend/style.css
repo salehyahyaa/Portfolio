@@ -666,6 +666,15 @@ a {
   opacity: 1;
 }
 
+/* Google Scholar keeps its brand colours in both themes */
+.menu-icon[src*="google-scholar"],
+.menu-icon[src*="google-scholar"]:hover,
+[data-theme="dark"] .menu-icon[src*="google-scholar"],
+[data-theme="dark"] .menu-icon[src*="google-scholar"]:hover {
+  filter: none;
+  border-radius: 0;
+}
+
 /* Hide social icons when menu is closing */
 .menu-overlay:not(.open) .menu-socials {
   transition-delay: 0s;
